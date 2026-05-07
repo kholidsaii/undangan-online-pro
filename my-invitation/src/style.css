@@ -1,0 +1,15 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap');
+
+/* Import Tailwind v4 */
+@import "tailwindcss";
+
+/* Custom Styling */
+.font-wedding {
+    font-family: 'Great Vibes', cursive;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #fdfbf7;
+}
